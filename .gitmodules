@@ -5,3 +5,6 @@
 [submodule "nprcgenekeepr"]
 	path = nprcgenekeepr
 	url = https://github.com/rmsharp/nprcgenekeepr
+[submodule "pedkindraw"]
+	path = pedkindraw
+	url = https://github.com/rmsharp/pedkindraw
